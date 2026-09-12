@@ -1,0 +1,8 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[70006],{
+
+/***/ 222089:
+function(_,__,__webpack_require__){__webpack_require__.n_x=__webpack_require__.n;const __web_req__=__webpack_require__;__web_req__(682630);globalThis._456c437108d2d2713799e19380be528d=globalThis._456c437108d2d2713799e19380be528d||{};(function(__c){__c.TLb=()=>({className:"xkdpibf x1717udv x9r1u3d xng3xce xc342km xb3r6kr x1qvwoe0 x1o0tod x10l6tqk xuxw1ft xjm9jq1 x13vifvy x1i1rx1s"});__c.Ms={kJb:"CANVA_AUTH_REQUIRED",Bjb:"DEFERRED_LOGIN_TOKEN_EXPIRED",NJb:"EMAIL_OTP_REQUIRED",eha:"INELIGIBLE_EMAIL",EKb:"OAUTH_ACCOUNT_UNVERIFIED_EMAIL",Njb:"OAUTH_LINKING_REQUIRED",jha:"OAUTH_REQUIRED",$oa:"SSO_REQUIRED"};
+}).call(globalThis,globalThis._456c437108d2d2713799e19380be528d);}
+
+}])
+//# sourceMappingURL=sourcemaps/39a8d5fffe243531.js.map

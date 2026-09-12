@@ -1,0 +1,8 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[42368],{
+
+/***/ 8840:
+function(_,__,__webpack_require__){__webpack_require__.n_x=__webpack_require__.n;const __web_req__=__webpack_require__;__web_req__(682630);__web_req__(657129);__web_req__(773302);globalThis._456c437108d2d2713799e19380be528d=globalThis._456c437108d2d2713799e19380be528d||{};(function(__c){var ofl=__webpack_require__(296713).jsx;var pfl=__webpack_require__(850680).nu;var qfl=__webpack_require__(978109).memo;__c.c5a={aKd:function({Ap:a,iha:b,Tm:c,D:d,pj:e}){var {bo:f}=c(__c.zK);c=qfl(function({model:h}){var k=a&&h.Iw?.length?ofl(a,{model:h.Iw}):void 0,l=h.jRa?ofl(b,{}):void 0,m=ofl(f,{Zq:!0,bt:h.ak});return ofl(pfl,{children:()=>ofl(__c.sl,{breadcrumbs:k,Iq:m,Eyb:l})})});return{Oqd:__c.Dp("PHOTOS_SEARCH",d,e)(c)}}};
+}).call(globalThis,globalThis._456c437108d2d2713799e19380be528d);}
+
+}])
+//# sourceMappingURL=sourcemaps/6f453e8df6d45d2f.js.map

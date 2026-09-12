@@ -1,0 +1,8 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[44553],{
+
+/***/ 486185:
+function(_,__,__webpack_require__){__webpack_require__.n_x=__webpack_require__.n;const __web_req__=__webpack_require__;__web_req__(682630);globalThis._456c437108d2d2713799e19380be528d=globalThis._456c437108d2d2713799e19380be528d||{};(function(__c){var bzb;__c.Mp=function(a){return a?"rtl":"ltr"};bzb=__webpack_require__(174762);__c.czb=bzb.detectScrollType;__c.Np=bzb.getNormalizedScrollLeft;__c.dzb=bzb.setNormalizedScrollLeft;
+}).call(globalThis,globalThis._456c437108d2d2713799e19380be528d);}
+
+}])
+//# sourceMappingURL=sourcemaps/3eb00e683af8111b.js.map
